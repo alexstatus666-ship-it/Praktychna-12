@@ -61,7 +61,6 @@ public class Main {
         return line;
     }
 
-    // Файл, створений в іншому редакторі, може не мати переносу в кінці.
     private static boolean needsNewLine() throws IOException {
         if (file.length() == 0) {
             return false;
